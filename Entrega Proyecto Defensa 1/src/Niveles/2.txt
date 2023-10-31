@@ -1,0 +1,102 @@
+//SIZE
+Fila: 7
+Columna: 7
+//SIZE
+
+numeros recomendados entre 0 y 10, mayor a 10 es un caos.
+-1 si no existe tdp-1.
+
+//PROBABILIDADTDP1
+5
+//PROBABILIDADTDP1
+
+se permiten comentarios entre etiquetas.
+
+C: Caramelo
+H: Rayado horizontal
+V: Rayado vertical
+E: Envuelto
+G: Glaseado
+1: tdp-1
+2: tdp-2
+
+//ENTIDADES
+CCCCCCC
+CCCCCCC
+CVCCCCH
+CCCCCCC
+CCCCCCC
+CCCCCCC
+CCCCCCC
+//ENTIDADES
+
+1: Azul
+2: Verde
+3: Naranja
+4: Violeta
+5: Rojo
+6: Negro
+
+en la posicion correspondinte a un glaseado
+no importa el caracter que se use.
+
+//COLORES
+3254514
+2151425
+4535251
+2151355
+4132415
+5235541
+1515224
+//COLORES
+
+temporizadores en segundos y 
+expresados solo con numeros.
+
+//TEMPORIZADORES
+60
+//TEMPORIZADORES
+
+G: Espacio con gelatina
+-: Espacio sin gelatina
+
+//GELATINAS
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+//GELATINAS
+
+
+para los objetivos se utiliza
+el orden de los colores segun 
+la clase color:
+
+1: Azul
+2: Verde
+3: Naranja
+4: Violeta
+5: Rojo
+6: Negro
+
+//OBJETIVOS
+Cantidad de azules: 10
+Cantidad de verdes: 10
+Cantidad de naranjas: 10
+Cantidad de violetas: 10
+Cantidad de rojos: 10
+Cantidad de Movimientos: 50
+Cantidad de Gelatinas: 0
+Cantidad de Envueltos: 0
+Cantidad de Glaseados: 0
+Cantidad de Rayados: 0
+//OBJETIVOS
+
+el tiempo es en segundos
+
+//TIEMPO
+Tiempo del nivel: 60
+//TIEMPO
