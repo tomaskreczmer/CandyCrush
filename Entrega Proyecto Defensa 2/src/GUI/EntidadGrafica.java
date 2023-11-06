@@ -1,0 +1,35 @@
+package GUI;
+
+/**
+ * Define los mensajes posibles de solicitar por sobre las entidades gráficas de la aplicación.
+ *
+ */
+public interface EntidadGrafica {
+	/**
+	 * Notifica a la entidad gráfica de que, la entidad lógica, modificó su estado.
+	 * Desencadena la actualización de la entidad gráfica en la ventana de la aplicación, considerando el nuevo estado.
+	 */
+	public void notificarse_cambio_estado();
+	
+	/**
+	 * Notifica a la entidad gráfica de que, la entidad lógica esta cayendo en una cascada.
+	 * Desencadena la actualización de la entidad gráfica en la ventana de la aplicación, considerando su nueva posición, y animando este
+	 * movimiento.
+	 */
+	public void notificarse_cambio_posicion();
+	
+	/**
+	 * Notifica a la entidad gráfica de que, la entidad lógica esta intercambiandose.
+	 * Desencadena la actualización de la entidad gráfica en la ventana de la aplicación, considerando su nueva posición, y animando este
+	 * movimiento.
+	 */
+	public void notificarse_intercambio();
+	
+	
+	/**
+	 * Notifica a la entidad gráfica de que, la entidad lógica se detono.
+	 * Desencadena la actualización de la entidad gráfica en la ventana de la aplicación, considerando su nueva posición, y animando este
+	 * movimiento.
+	 */
+	public void notificarse_detonacion();	
+}
