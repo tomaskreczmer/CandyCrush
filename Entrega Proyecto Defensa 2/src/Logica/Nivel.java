@@ -81,9 +81,9 @@ public class Nivel implements ObservadorDeDetonacion, ObjetoTemporizado
 		temporizador.pausar();
 		tablero.pausar();
 		
-		partida.setVidas(juego.getVidas() - 1);
+		partida.setVidas(0);
 		
-		juego.notificarNivelPerdido(this);
+		juego.notificarExplosionTDP2(this);
 	}
 
 	@Override

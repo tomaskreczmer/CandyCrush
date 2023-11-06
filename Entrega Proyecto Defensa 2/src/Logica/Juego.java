@@ -82,6 +82,12 @@ public class Juego implements ObjetoPausable
 		}
 	}
 	
+	public void notificarExplosionTDP2(Nivel nivel)
+	{
+		vidasRestantes = 0;
+		perderJuego(nivel);
+	}
+	
 	//------------------------------------------------------------------CONSULTAS------------------------------------------------------------------//
 
 	@Override
