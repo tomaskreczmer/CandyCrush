@@ -1,0 +1,32 @@
+Archivo encargado de codificar los objetivos de cada nivel.
+
+Tipos de entidades:
+Caramelo: C
+Envuelto: E
+Gelatina: g
+Glaseado: G
+Rayado Horizontal: H
+Rayado Vertical: V
+TDP1: U
+TDP2: D
+
+Cada objetivo debe estar en una unica linea.
+
+
+* AZUL ----> 0
+* VERDE ---> 1
+* NARANJA -> 2
+* VIOLETA -> 3
+* ROJO ----> 4
+
+cada objtivo tiene la forma:
+color-tipo-cantidad
+tipo-cantidad
+
+solo gelatinas, glaseados y tdp-2 no tienen colores el resto si.
+
+//OBJETIVOS
+1-C-3
+1-U-1
+D-1
+//OBJETIVOS

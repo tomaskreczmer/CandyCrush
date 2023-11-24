@@ -1,0 +1,24 @@
+cada forma DEBE estar en una unica linea.
+
+los pares DEBEN estar separados por coma.
+
+las formas tienen prioridad, la primera forma tiene la mayor
+prioridad y la ultima forma tiene la menor prioridad.
+
+el tipo de entidad creada esta definida en la clase tablero.
+
+Tipos actuales:
+Crear Envuelto: 50001
+Crear Rayado vertical: 50002
+Crear Rayado horizontal: 50003
+No crear nada: 0
+
+//FORMAS
+Forma + - Crea 50001 = (0,1),(1,0),(1,1),(1,2),(2,1)
+Forma T - Crea 50001 = (0,0),(0,1),(0,2),(1,1),(2,1)
+Forma L - Crea 50001 = (0,0),(1,0),(2,0),(2,1),(2,2)
+Match cuatro Vertical   - Crea 50002 = (0,0),(1,0),(2,0),(3,0)
+Match cuatro Horizontal - Crea 50003 = (0,0),(0,1),(0,2),(0,3)
+Match tres Vertical - Crea 0 = (0,0),(1,0),(2,0)
+Match tres Horizontal - Crea 0 = (0,0),(0,1),(0,2)
+//FORMAS

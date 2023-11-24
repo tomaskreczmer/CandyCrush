@@ -1,0 +1,8 @@
+--NIVEL 2--
+
+Reglas de match para este nivel son:
+. +
+. match 3.
+
+Hay un TDP1 con 15 segundos de
+temporizador.

@@ -1,0 +1,18 @@
+//ENVUELTOS
+Forma + - Cantidad 5 = (0,1),(1,0),(1,1),(1,2),(2,1)
+Forma L - Cantidad 4 = (0,0),(1,0),(2,0),(2,1)
+Forma T - Cantidad 5 = (0,0),(0,1),(0,2),(1,1),(2,1)
+//ENVUELTOS
+
+//VERTICALES
+Forma Vertical   - Cantidad 4 = (0,0),(1,0),(2,0),(3,0)
+//VERTICALES
+
+//HORIZONTALES
+Forma Horizontal - Cantidad 4 = (0,0),(0,1),(0,2),(0,3)
+//HORIZONTALES
+
+//MATCH3
+Forma Vertical Cantidad 3 = (0,0),(1,0),(2,0)
+Forma Horizontal Cantidad 3 = (0,0),(0,1),(0,2)
+//MATCH3

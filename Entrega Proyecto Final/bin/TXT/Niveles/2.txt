@@ -1,0 +1,83 @@
+//SIZE
+Fila: 7
+Columna: 7
+//SIZE
+
+numeros recomendados entre 0 y 10, mayor a 10 es un caos.
+-1 si no existe tdp-1.
+
+//PROBABILIDADTDP1
+-1
+//PROBABILIDADTDP1
+
+se permiten comentarios entre etiquetas.
+
+C: Caramelo
+H: Rayado horizontal
+V: Rayado vertical
+E: Envuelto
+G: Glaseado
+1: tdp-1
+2: tdp-2
+
+//ENTIDADES
+CHCCCCC
+CCCCCCC
+CECCCC1
+CCCCC21
+CCVVCCC
+CCECCCC
+CCCCCCC
+//ENTIDADES
+
+* AZUL ----> 0
+* VERDE ---> 1
+* NARANJA -> 2
+* VIOLETA -> 3
+* ROJO ----> 4
+
+en la posicion correspondinte a un glaseado o tdp-2
+no importa el caracter que se use.
+
+//COLORES
+1304244
+4323201
+1143323
+2132421
+2424321
+1321423
+2243432
+//COLORES
+
+temporizadores en segundos y 
+expresados solo con numeros.
+cada temporizador DEBE estar en una unica linea.
+
+//TEMPORIZADORES
+15
+//TEMPORIZADORES
+
+G: Espacio con gelatina
+-: Espacio sin gelatina (no es estrictamente necesario un -)
+
+//GELATINAS
+-------
+-------
+-------
+-------
+-------
+-------
+-------
+//GELATINAS
+
+el tiempo es en segundos
+
+//TIEMPO
+Tiempo del nivel: 30
+//TIEMPO
+
+
+//MOVIMIENTOS
+30
+//MOVIMIENTOS
+
